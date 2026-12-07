@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1795048846687,
+      "tag": "0000_productive_inhumans",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1795060864456,
+      "tag": "0001_sturdy_black_panther",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1795068710546,
+      "tag": "0002_bouncy_tempest",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1795392485971,
+      "tag": "0003_calm_diamondback",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1795397126502,
+      "tag": "0004_secret_tarantula",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1795410000000,
+      "tag": "0005_add_cart_items",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1795654376535,
+      "tag": "0006_young_nitro",
+      "breakpoints": true
+    }
+  ]
+}
